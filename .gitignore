@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+config.local.php
+arduino/config.local.h
+*.log
+*.sql.gz
+*.dump
+*.pem
+*.key
+*.zip
+vendor/
+node_modules/
+__pycache__/
+.DS_Store
+Thumbs.db

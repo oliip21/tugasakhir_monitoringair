@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS measurements (
+    id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    value SMALLINT UNSIGNED NOT NULL,
+    measured_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    INDEX measurements_measured_at_idx (measured_at)
+);
